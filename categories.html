@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Categories | Verdict</title>
+<meta name="description" content="Browse product categories including AI tools, software, courses, marketing, finance, and more.">
+<link rel="canonical" href="https://www.yourdomain.com/categories.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Categories | Verdict">
+<meta property="og:description" content="Browse product categories including AI tools, software, courses, marketing, finance, and more.">
+<meta property="og:url" content="https://www.yourdomain.com/categories.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="Verdict home"><span class="brand-mark" aria-hidden="true">V</span>Verdict</a>
+    <nav class="nav-primary" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="categories.html" aria-current="page">Categories</a>
+      <a href="deals.html">Deals</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="products.html" class="btn btn-gold btn-sm">Explore Products</a>
+    </nav>
+    <div class="header-actions">
+      <button class="search-toggle" aria-label="Open search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <a href="deals.html" class="btn btn-secondary btn-sm">See Deals</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="search-panel" data-open="false" role="dialog" aria-modal="true" aria-label="Site search">
+  <div class="search-panel__box">
+    <form id="searchForm" role="search">
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      <input type="search" id="searchInput" placeholder="Search products, categories, articles…" aria-label="Search">
+      <button type="button" class="search-close">Close</button>
+    </form>
+    <div id="searchResults"></div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Categories</span></div>
+      <h1>Browse by Category</h1>
+      <p class="lede">Ten categories covering the tools people ask us about most. Each links to every reviewed product within it.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-4">
+        <a class="category-card" id="ai-tools" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-robot" aria-hidden="true"></i></div>
+          <h3>AI Tools</h3><p>Writing, image, and automation tools powered by AI.</p>
+          <span class="category-card__count">18 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a class="category-card" id="software" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-display" aria-hidden="true"></i></div>
+          <h3>Software</h3><p>Business apps for scheduling, invoicing, and operations.</p>
+          <span class="category-card__count">22 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a class="category-card" id="online-courses" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+          <h3>Online Courses</h3><p>Structured learning for entrepreneurs and career switchers.</p>
+          <span class="category-card__count">14 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a class="category-card" id="business" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
+          <h3>Business</h3><p>Operations, HR, and legal tools for growing companies.</p>
+          <span class="category-card__count">12 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a class="category-card" id="marketing" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div>
+          <h3>Marketing</h3><p>Email, social, and ad tools to grow an audience.</p>
+          <span class="category-card__count">16 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a class="category-card" id="finance" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-sack-dollar" aria-hidden="true"></i></div>
+          <h3>Finance</h3><p>Bookkeeping, invoicing, and tax-prep software.</p>
+          <span class="category-card__count">10 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a class="category-card" id="health-fitness" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div>
+          <h3>Health &amp; Fitness</h3><p>Apps and programs for training, nutrition, and recovery.</p>
+          <span class="category-card__count">9 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a class="category-card" id="technology" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+          <h3>Technology</h3><p>Hardware, hosting, and developer tools worth knowing about.</p>
+          <span class="category-card__count">11 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a class="category-card" id="productivity" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
+          <h3>Productivity</h3><p>Task, project, and time management tools.</p>
+          <span class="category-card__count">13 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a class="category-card" id="ecommerce" href="products.html">
+          <div class="category-card__icon"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i></div>
+          <h3>E-commerce</h3><p>Storefronts, payments, and inventory tools for sellers.</p>
+          <span class="category-card__count">15 products</span>
+          <span class="category-card__link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">V</span>Verdict</a>
+        <p>Independent research and comparisons to help you choose products with confidence.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Verdict on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Verdict on TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Verdict on YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Verdict on X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Verdict on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul><li><a href="products.html">Product Reviews</a></li><li><a href="index.html#featured">Comparisons</a></li><li><a href="deals.html">Deals</a></li><li><a href="categories.html">Categories</a></li></ul></div>
+      <div class="footer-col"><h4>Legal</h4><ul><li><a href="terms.html#affiliate-disclosure">Affiliate Disclosure</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms &amp; Conditions</a></li><li><a href="privacy.html#cookies">Cookie Policy</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Verdict. All rights reserved.</span>
+      <span>Verdict is a member of Digistore24, Impact, ClickBank, and Amazon Associates affiliate programs.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
