@@ -6,6 +6,9 @@
 <title>Adjustable Dumbbell Set Review — VitalRing</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
 <style>
   .breadcrumb{font-size:0.85rem;color:var(--slate);margin-bottom:24px;}
@@ -118,13 +121,77 @@
   <div class="wrap">
     <div class="footer-grid">
       <div><a href="index.html" class="brand" style="margin-bottom:14px;"><div class="brand-mark"></div><span class="brand-name">Vital<span>Ring</span></span></a><p style="margin-top:14px;color:var(--slate);font-size:0.9rem;max-width:280px;">Honest, ring-rated fitness gear reviews. Affiliate-funded, reader-first.</p></div>
-      <div><h5>Categories</h5><ul><li><a href="category.html">Home Gym</a></li><li><a href="category.html">Supplements</a></li><li><a href="category.html">Wearables</a></li><li><a href="category.html">Recovery</a></li></ul></div>
+      <div><h5>Categories</h5><ul><li><a href="home-gym.html">Home Gym</a></li><li><a href="supplements.html">Supplements</a></li><li><a href="wearables.html">Wearables</a></li><li><a href="recovery.html">Recovery</a></li></ul></div>
       <div><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="disclosure.html">Affiliate Disclosure</a></li></ul></div>
       <div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="disclosure.html">Disclosure</a></li></ul></div>
     </div>
     <div class="footer-disclosure">VitalRing participates in affiliate programs. When you buy through links on this site, we may earn a commission at no extra cost to you.</div>
   </div>
 </footer>
+
+<script>
+  const productCatalog = {
+    'adjustable-dumbbell-set': {
+      title: 'Adjustable Dumbbell Set',
+      category: 'Home Gym',
+      categoryPath: 'home-gym.html',
+      imageLabel: 'Adjustable Dumbbell Set product image coming soon'
+    },
+    'foldable-squat-rack': {
+      title: 'Foldable Squat Rack',
+      category: 'Home Gym',
+      categoryPath: 'home-gym.html',
+      imageLabel: 'Foldable Squat Rack product image coming soon'
+    },
+    'whey-protein-isolate': {
+      title: 'Whey Protein Isolate',
+      category: 'Supplements',
+      categoryPath: 'supplements.html',
+      imageLabel: 'Whey Protein Isolate product image coming soon'
+    },
+    'creatine-monohydrate': {
+      title: 'Creatine Monohydrate',
+      category: 'Supplements',
+      categoryPath: 'supplements.html',
+      imageLabel: 'Creatine Monohydrate product image coming soon'
+    },
+    'gps-fitness-watch': {
+      title: 'GPS Fitness Watch',
+      category: 'Wearables',
+      categoryPath: 'wearables.html',
+      imageLabel: 'GPS Fitness Watch product image coming soon'
+    },
+    'percussion-massage-gun': {
+      title: 'Percussion Massage Gun',
+      category: 'Recovery',
+      categoryPath: 'recovery.html',
+      imageLabel: 'Percussion Massage Gun product image coming soon'
+    }
+  };
+
+  const params = new URLSearchParams(window.location.search);
+  const productKey = params.get('product');
+  const product = productCatalog[productKey] || productCatalog['adjustable-dumbbell-set'];
+
+  const breadcrumb = document.querySelector('.breadcrumb');
+  if (breadcrumb) {
+    breadcrumb.innerHTML = `<a href="index.html">Home</a> / <a href="${product.categoryPath}">${product.category}</a> / ${product.title}`;
+  }
+
+  const reviewPhoto = document.querySelector('.review-photo');
+  if (reviewPhoto) {
+    reviewPhoto.textContent = product.title;
+    reviewPhoto.setAttribute('aria-label', product.imageLabel);
+  }
+
+  const pageTitle = `${product.title} Review — VitalRing`;
+  document.title = pageTitle;
+
+  const pageHeading = document.querySelector('h1');
+  if (pageHeading) {
+    pageHeading.textContent = product.title;
+  }
+</script>
 
 </body>
 </html>
