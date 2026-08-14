@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Reviews — VitalRing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px;}
+  .filter-chip{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:0.88rem;font-weight:500;cursor:pointer;}
+  .filter-chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-row">
+    <a href="index.html" class="brand"><div class="brand-mark"></div><span class="brand-name">Vital<span>Ring</span></span></a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="category.html" class="active">Reviews</a>
+      <a href="about.html">About</a>
+      <a href="disclosure.html">Disclosure</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" onclick="document.getElementById('mobile-menu').classList.add('open')">☰</button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" onclick="document.getElementById('mobile-menu').classList.remove('open')">×</button>
+  <a href="index.html">Home</a>
+  <a href="category.html">Reviews</a>
+  <a href="about.html">About</a>
+  <a href="disclosure.html">Disclosure</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<section class="page-head">
+  <div class="wrap">
+    <div class="eyebrow">ALL REVIEWS</div>
+    <h1>Every product, one honest scoring system.</h1>
+    <p>Filter by category, or just browse — everything here has been ring-scored the same way.</p>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="filter-bar">
+      <div class="filter-chip active">All</div>
+      <div class="filter-chip">Home Gym</div>
+      <div class="filter-chip">Supplements</div>
+      <div class="filter-chip">Wearables</div>
+      <div class="filter-chip">Recovery</div>
+    </div>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-thumb">Product photo</div>
+        <div class="product-body">
+          <div class="product-cat">Home Gym</div>
+          <h3>Adjustable Dumbbell Set</h3>
+          <div class="product-meta">
+            <div class="product-price">R2,499</div>
+            <div class="mini-ring"><svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="24" fill="none" stroke-width="6"/><circle class="fill" cx="30" cy="30" r="24" fill="none" stroke-width="6" stroke-dasharray="150.8" stroke-dashoffset="12.06"/></svg><div class="mini-ring-label">92</div></div>
+          </div>
+          <a href="review-template.html" class="product-cta">Read the review →</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb">Product photo</div>
+        <div class="product-body">
+          <div class="product-cat">Supplements</div>
+          <h3>Whey Protein Isolate</h3>
+          <div class="product-meta">
+            <div class="product-price">R649</div>
+            <div class="mini-ring"><svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="24" fill="none" stroke-width="6"/><circle class="fill" cx="30" cy="30" r="24" fill="none" stroke-width="6" stroke-dasharray="150.8" stroke-dashoffset="7.54"/></svg><div class="mini-ring-label">95</div></div>
+          </div>
+          <a href="review-template.html" class="product-cta">Read the review →</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb">Product photo</div>
+        <div class="product-body">
+          <div class="product-cat">Wearables</div>
+          <h3>GPS Fitness Watch</h3>
+          <div class="product-meta">
+            <div class="product-price">R3,999</div>
+            <div class="mini-ring"><svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="24" fill="none" stroke-width="6"/><circle class="fill" cx="30" cy="30" r="24" fill="none" stroke-width="6" stroke-dasharray="150.8" stroke-dashoffset="18.1"/></svg><div class="mini-ring-label">88</div></div>
+          </div>
+          <a href="review-template.html" class="product-cta">Read the review →</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb">Product photo</div>
+        <div class="product-body">
+          <div class="product-cat">Recovery</div>
+          <h3>Percussion Massage Gun</h3>
+          <div class="product-meta">
+            <div class="product-price">R1,299</div>
+            <div class="mini-ring"><svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="24" fill="none" stroke-width="6"/><circle class="fill" cx="30" cy="30" r="24" fill="none" stroke-width="6" stroke-dasharray="150.8" stroke-dashoffset="15.08"/></svg><div class="mini-ring-label">90</div></div>
+          </div>
+          <a href="review-template.html" class="product-cta">Read the review →</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb">Product photo</div>
+        <div class="product-body">
+          <div class="product-cat">Home Gym</div>
+          <h3>Foldable Squat Rack</h3>
+          <div class="product-meta">
+            <div class="product-price">R4,200</div>
+            <div class="mini-ring"><svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="24" fill="none" stroke-width="6"/><circle class="fill" cx="30" cy="30" r="24" fill="none" stroke-width="6" stroke-dasharray="150.8" stroke-dashoffset="20"/></svg><div class="mini-ring-label">87</div></div>
+          </div>
+          <a href="review-template.html" class="product-cta">Read the review →</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb">Product photo</div>
+        <div class="product-body">
+          <div class="product-cat">Supplements</div>
+          <h3>Creatine Monohydrate</h3>
+          <div class="product-meta">
+            <div class="product-price">R399</div>
+            <div class="mini-ring"><svg viewBox="0 0 60 60"><circle class="track" cx="30" cy="30" r="24" fill="none" stroke-width="6"/><circle class="fill" cx="30" cy="30" r="24" fill="none" stroke-width="6" stroke-dasharray="150.8" stroke-dashoffset="9"/></svg><div class="mini-ring-label">94</div></div>
+          </div>
+          <a href="review-template.html" class="product-cta">Read the review →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><a href="index.html" class="brand" style="margin-bottom:14px;"><div class="brand-mark"></div><span class="brand-name">Vital<span>Ring</span></span></a><p style="margin-top:14px;color:var(--slate);font-size:0.9rem;max-width:280px;">Honest, ring-rated fitness gear reviews. Affiliate-funded, reader-first.</p></div>
+      <div><h5>Categories</h5><ul><li><a href="category.html">Home Gym</a></li><li><a href="category.html">Supplements</a></li><li><a href="category.html">Wearables</a></li><li><a href="category.html">Recovery</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="disclosure.html">Affiliate Disclosure</a></li></ul></div>
+      <div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="disclosure.html">Disclosure</a></li></ul></div>
+    </div>
+    <div class="footer-disclosure">VitalRing participates in affiliate programs. When you buy through links on this site, we may earn a commission at no extra cost to you.</div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.filter-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      const filter = chip.textContent.trim();
+      document.querySelectorAll('.product-card').forEach(card => {
+        const cat = card.querySelector('.product-cat').textContent.trim();
+        card.style.display = (filter === 'All' || cat === filter) ? '' : 'none';
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
